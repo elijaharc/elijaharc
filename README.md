@@ -26,6 +26,7 @@
 
 | Project | Overview | Stack |
 |---|---|---|
+| [GrillSeekr](https://grillseekr.vercel.app/) | IoT-powered public BBQ map built with a team in 30 hours for Hack the Gong, with live heat-and-motion availability, QR check-ins, and community issue reports. | React, TypeScript, Supabase, IoT |
 | [Antonio's Barbers Booking System](https://antoniosbarbers.barberos.space/) | Online appointments, dynamic availability, admin management, and client history for a working barbershop. | React, Supabase, Vercel |
 | [Faith + Hope Creations](https://faithplushopecreations.com/) | A warm, trust-focused website for handmade baby gifts, with clear paths to browse and order. | React, Vite, Supabase |
 | [FlyDreamAir](https://fly-dream-air-omega.vercel.app/) | Airline booking prototype with flight search, destination browsing, and booking flows. | React, Vercel, UI/UX |

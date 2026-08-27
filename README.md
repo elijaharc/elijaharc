@@ -26,6 +26,7 @@
 
 | Project | Overview | Stack |
 |---|---|---|
+| [Tools](https://tools.brewingcode.dev/) | A curated collection of useful web tools I built for everyday tasks, experiments, and productivity. | React, TypeScript, Vite |
 | [GrillSeekr](https://grillseekr.vercel.app/) | IoT-powered public BBQ map built with a team in 30 hours for Hack the Gong, with live heat-and-motion availability, QR check-ins, and community issue reports. | React, TypeScript, Supabase, IoT |
 | [Antonio's Barbers Booking System](https://antoniosbarbers.barberos.space/) | Online appointments, dynamic availability, admin management, and client history for a working barbershop. | React, Supabase, Vercel |
 | [Faith + Hope Creations](https://faithplushopecreations.com/) | A warm, trust-focused website for handmade baby gifts, with clear paths to browse and order. | React, Vite, Supabase |
